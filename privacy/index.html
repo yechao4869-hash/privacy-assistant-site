@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>隐私政策 · Privacy Policy — 隐私助手</title>
+  <style>
+:root {
+  --bg: #f5f5f7;
+  --card: #ffffff;
+  --text: #1d1d1f;
+  --muted: #6e6e73;
+  --accent: #007aff;
+  --border: #e5e5ea;
+  --gold: #b8860b;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Noto Sans CJK SC", "Helvetica Neue", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+header {
+  background: rgba(255,255,255,0.88);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.nav {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.brand {
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--text);
+  text-decoration: none;
+}
+.nav-links {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-links a:hover, .nav-links a.active { color: var(--accent); }
+main {
+  max-width: 860px;
+  margin: 36px auto 64px;
+  padding: 0 20px;
+}
+.hero {
+  background: linear-gradient(135deg, #0b1220 0%, #162447 100%);
+  color: #fff;
+  border-radius: 24px;
+  padding: 40px 32px;
+  margin-bottom: 24px;
+}
+.hero h1 { font-size: 30px; line-height: 1.25; margin-bottom: 10px; }
+.hero .en-sub { font-size: 15px; color: rgba(255,255,255,0.78); margin-bottom: 16px; }
+.hero p { font-size: 15px; color: rgba(255,255,255,0.9); max-width: 680px; }
+.card {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 28px;
+  margin-bottom: 18px;
+  border: 1px solid var(--border);
+}
+h2 { font-size: 20px; margin-bottom: 12px; color: var(--text); }
+h3 { font-size: 16px; margin: 16px 0 6px; color: var(--text); }
+p { margin-bottom: 10px; font-size: 15px; }
+.en { color: var(--muted); font-size: 14px; }
+ul { padding-left: 20px; margin: 8px 0 12px; }
+li { margin-bottom: 6px; font-size: 15px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+.feat {
+  background: #fafafa;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+}
+.feat strong { display: block; margin-bottom: 4px; font-size: 15px; }
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  background: rgba(0,122,255,0.1);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+a { color: var(--accent); }
+footer {
+  max-width: 860px;
+  margin: 0 auto 48px;
+  padding: 0 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+</style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="../">隐私助手 · Privacy Assistant</a>
+      <div class="nav-links">
+        <a href="../">支持 Support</a>
+        <a class="active" href="./">隐私政策 Privacy</a>
+        <a href="../terms/">使用条款 Terms</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <div class="card">
+      <span class="badge">生效日期 / Effective Date: 2026-12-28</span>
+      <h1>隐私政策 · Privacy Policy</h1>
+      <p class="en">Applies to: 隐私助手 - 应用隐藏与计算器伪装 (Privacy Assistant, Bundle ID: com.chaoye.superapplock)</p>
+
+      <h3>1. 本地存储，不收集数据 / Local Storage, Zero Data Collection</h3>
+      <p>「隐私助手」不需要注册账号，也不会收集、上传、共享或出售你的任何个人信息。应用密码、隐藏与锁定配置、私密相册、私密联系人和私密笔记都只保存在你的设备上。</p>
+      <p class="en">Privacy Assistant does not require account registration and does not collect, upload, share, or sell any personal data. Your app passcode, hiding/locking configurations, private photo album, private contacts, and private notes remain exclusively on your device.</p>
+
+      <h3>2. 加密与钥匙串 / Encryption & Keychain</h3>
+      <p>应用密码以加盐哈希的形式保存在系统钥匙串中；私密相册、联系人和笔记使用 AES-GCM 加密后保存在应用沙盒内，加密密钥同样存放在系统钥匙串中。</p>
+      <p class="en">Your app passcode is stored as a salted hash in the iOS Keychain. Private photos, videos, contacts, and notes are encrypted using AES-GCM inside the local app sandbox, with encryption keys protected in the iOS Keychain.</p>
+
+      <h3>3. 系统权限说明 / System Permissions</h3>
+      <p>「屏幕使用时间」权限（Apple FamilyControls 个人模式与 ManagedSettings 框架）仅用于在本机隐藏或锁定你选择的应用及提供防卸载保护，应用无法读取其他应用里的任何内容。Face ID 仅用于本机身份验证，应用不会获得你的面容数据。导入私密相册使用系统照片选择器（PHPicker），只有你选中的照片或视频才会被导入。保存伪装图标时仅会向相册写入图片，不会读取相册。</p>
+      <p class="en">Screen Time authorization (Apple FamilyControls in .individual mode and ManagedSettings) is used solely on-device to hide or lock apps you choose and enable anti-uninstall protection; the app cannot access content inside other apps. Face ID is handled strictly by iOS for local authentication. Importing into the private album uses the system photo picker so only items you explicitly select are imported.</p>
+
+      <h3>4. 购买与订阅 / In-App Purchases</h3>
+      <p>会员购买由 Apple App Store 处理，应用不会接触你的支付信息，只会读取 Apple StoreKit 返回的购买状态来判断是否已开通会员。</p>
+      <p class="en">All VIP purchases and subscriptions are processed directly by Apple App Store. We never receive or store your payment information and only verify entitlement status locally via Apple StoreKit.</p>
+
+      <h3>5. 数据删除 / Data Deletion</h3>
+      <p>卸载应用会删除本机保存的所有沙盒数据（系统钥匙串中的项目可能保留）。重要的私密照片请提前导出加密备份。</p>
+      <p class="en">Uninstalling the app removes all locally stored sandbox data (Keychain items may persist per iOS behavior). Please export an encrypted backup of important private media before uninstalling.</p>
+
+      <h3>6. 联系我们 / Contact Us</h3>
+      <p>如对本隐私政策有任何疑问，请通过邮件联系：<a href="mailto:nguyetnhu3002@gmail.com">nguyetnhu3002@gmail.com</a>。</p>
+      <p class="en">If you have any questions about this Privacy Policy, please contact us at <a href="mailto:nguyetnhu3002@gmail.com">nguyetnhu3002@gmail.com</a>.</p>
+    </div>
+  </main>
+  <footer>
+    <p>© 2026 Cam linh Nguyen · 隐私助手 (Privacy Assistant) · <a href="../">支持页</a> · <a href="../terms/">使用条款</a></p>
+  </footer>
+</body>
+</html>
